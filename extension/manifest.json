@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Meeting Recorder Local MVP",
+  "version": "0.2.0",
+  "description": "Records meeting tabs locally and sends them to a local Python transcription service.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7PRTsWvYKjhK7/+5JTFC/OTIW9OAh4PDKBBrmDWbPxxql0flJSGL1I6hXeTaRGOUrRK5P42ashYnE0C4ZQM5xIU53rYUp+fepOkwxxXyNonjsM8dMN+u9io0JwgBmp7ISPhFZQaIna/Bkqxi8h6oeEg7fum2AoljX/ny87+uz1srjSsQeT6INnittA33XSmr2sFi41zHAlAJFCQmVD9FrDvbxfpx+RKt9RXk1RzLOCuJ45aCLFqkLuUXiWaNamj3C9vpt/DUJ8ULJrNG8L2vs/6EBrsy55V5NHYkZ1Pp+mQeD3nniwakIgUJ8YhK9ciXic2oySDrvptsxhche9pyPQIDAQAB",
+  "permissions": [
+    "tabCapture",
+    "offscreen",
+    "storage",
+    "activeTab",
+    "nativeMessaging",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://localhost:8765/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Meeting Recorder"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Microphone Permission</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="permission-page">
+      <h1>Microphone Permission</h1>
+      <p id="status" class="status">Click the button and allow microphone access. Recording will start for the meeting tab after permission is granted.</p>
+
+      <div class="button-row">
+        <button id="grantButton" type="button">Allow microphone</button>
+      </div>
+
+      <section>
+        <h2>Troubleshooting</h2>
+        <p>If Chrome does not show a prompt, enable microphone access for Google Chrome in macOS Privacy & Security settings, then restart Chrome.</p>
+        <p>Keep the meeting tab open while granting permission.</p>
+      </section>
+    </main>
+
+    <script src="mic-permission.js"></script>
+  </body>
+</html>

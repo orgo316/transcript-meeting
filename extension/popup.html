@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Recorder</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div>
+          <p class="eyebrow">Local</p>
+          <h1>Meeting Recorder</h1>
+        </div>
+        <span id="serviceStatus" class="service-pill">Starting</span>
+      </header>
+
+      <section class="panel">
+        <label for="language">Language</label>
+        <select id="language">
+          <option value="auto">auto</option>
+          <option value="en">en</option>
+          <option value="ru" selected>ru</option>
+          <option value="de">de</option>
+          <option value="ar">ar</option>
+          <option value="es">es</option>
+          <option value="fr">fr</option>
+        </select>
+
+        <div class="button-row">
+          <button id="startButton" type="button">Start</button>
+          <button id="stopButton" type="button" disabled>Stop</button>
+        </div>
+      </section>
+
+      <section class="panel import-panel">
+        <label for="mediaFile">Media file</label>
+        <input id="mediaFile" type="file" accept="audio/*,video/*,.webm,.mkv,.mp4,.mov,.m4a,.mp3,.wav,.ogg,.flac,.aac">
+        <button id="importButton" class="secondary-button" type="button" disabled>Transcribe file</button>
+        <p id="importStatus" class="muted"></p>
+      </section>
+
+      <button id="recordingsButton" class="secondary-button wide-button" type="button">Recordings</button>
+
+      <section id="statusPanel" class="status-panel" aria-live="polite">
+        <div class="status-row">
+          <span id="statusDot" class="status-dot"></span>
+          <strong id="status">Idle</strong>
+          <span id="elapsedTime" class="elapsed">00:00</span>
+        </div>
+        <p id="statusDetail" class="status-detail">Ready to record the active tab.</p>
+        <div id="progressWrap" class="progress-wrap" hidden>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+          <p id="progressText" class="progress-text">0%</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

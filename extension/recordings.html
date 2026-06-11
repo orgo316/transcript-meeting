@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Recordings</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="library-page">
+      <header class="page-header app-header">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h1>Meeting Recordings</h1>
+          <p id="summary" class="muted">Loading local recordings...</p>
+        </div>
+        <div class="toolbar">
+          <span id="serviceStatus" class="service-pill">Starting</span>
+          <button id="gridButton" class="secondary-button active" type="button">Tiles</button>
+          <button id="listButton" class="secondary-button" type="button">List</button>
+          <button id="restartServiceButton" class="secondary-button" type="button">Restart service</button>
+          <button id="checkUpdateButton" class="secondary-button" type="button">Check update</button>
+          <button id="installUpdateButton" class="secondary-button" type="button" hidden>Install update</button>
+          <button id="refreshButton" type="button">Refresh</button>
+        </div>
+      </header>
+
+      <p id="status" class="status"></p>
+      <section class="panel library-import" aria-label="Import media">
+        <div>
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="auto">auto</option>
+            <option value="en">en</option>
+            <option value="ru" selected>ru</option>
+            <option value="de">de</option>
+            <option value="ar">ar</option>
+            <option value="es">es</option>
+            <option value="fr">fr</option>
+          </select>
+        </div>
+        <div>
+          <label for="mediaFile">Media file</label>
+          <input id="mediaFile" type="file" accept="audio/*,video/*,.webm,.mkv,.mp4,.mov,.m4a,.mp3,.wav,.ogg,.flac,.aac">
+        </div>
+        <button id="importButton" class="secondary-button" type="button" disabled>Transcribe file</button>
+        <p id="importStatus" class="muted"></p>
+      </section>
+      <section id="recordings" class="recordings-grid" aria-label="Recordings"></section>
+    </main>
+
+    <script src="recordings.js"></script>
+  </body>
+</html>

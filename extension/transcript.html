@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Meeting Transcript</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="transcript-page">
+      <header class="page-header">
+        <div>
+          <h1 id="title">Meeting Transcript</h1>
+          <p id="status" class="status">Status: loading</p>
+          <div id="progressWrap" class="progress-wrap transcript-progress" hidden>
+            <div class="progress-track">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <p id="progressText" class="progress-text">0%</p>
+          </div>
+          <p id="meetingMeta" class="muted"></p>
+        </div>
+        <div class="toolbar">
+          <span id="serviceStatus" class="service-pill">Starting</span>
+          <a class="button secondary-link" href="recordings.html">All recordings</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Media</h2>
+        <video id="videoPlayer" class="meeting-video" controls preload="metadata"></video>
+        <audio id="audioPlayer" class="meeting-audio" controls preload="metadata"></audio>
+      </section>
+
+      <section class="downloads" aria-label="Downloads">
+        <a id="sourceLink" class="button" href="#" target="_blank" rel="noreferrer">Download media</a>
+        <a id="txtLink" class="button" href="#" target="_blank" rel="noreferrer">Download txt</a>
+        <a id="jsonLink" class="button" href="#" target="_blank" rel="noreferrer">Download json</a>
+        <button id="openFolderButton" class="secondary-button" type="button">Open folder</button>
+        <button id="revealSourceButton" class="secondary-button" type="button">Show media</button>
+        <button id="revealTxtButton" class="secondary-button" type="button">Show txt</button>
+        <button id="reprocessButton" class="secondary-button" type="button">Re-transcribe</button>
+        <button id="deleteButton" class="secondary-button danger-button" type="button">Delete</button>
+      </section>
+
+      <section>
+        <h2>Transcript text</h2>
+        <pre id="transcriptText">Loading...</pre>
+      </section>
+
+      <section>
+        <h2>Transcript JSON</h2>
+        <pre id="transcriptJson">Loading...</pre>
+      </section>
+    </main>
+
+    <script src="transcript.js"></script>
+  </body>
+</html>

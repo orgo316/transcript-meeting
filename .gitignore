@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+local-service/.venv/
+.pytest_cache/
+
+# Local runtime data
+local-service/recordings/
+local-service/service.log
+local-service/.service.pid
+
+# Generated installers, packages, and local artifacts
+native-host/generated/
+backups/
+dist/
+*.zip
+
+# Machine-local launcher with absolute paths
+transcript meeting.sh
+
+# Local update config with deploy credentials/URLs
+update-config.json
+
+# Logs
+*.log
